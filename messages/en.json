@@ -1,0 +1,164 @@
+{
+  "meta": {
+    "title": "Dar Anbar | A scent that tells a story",
+    "description": "A Saudi oud and perfume house. Agarwood, amber and Taif rose, distilled slowly."
+  },
+  "brand": {
+    "nameAr": "دار عنبر",
+    "nameEn": "Dar Anbar"
+  },
+  "nav": {
+    "collections": "Collections",
+    "craft": "Craft",
+    "story": "Story",
+    "bag": "Bag",
+    "menu": "Menu",
+    "close": "Close"
+  },
+  "localeSwitcher": {
+    "label": "Language",
+    "ar": "العربية",
+    "en": "English"
+  },
+  "hero": {
+    "tagline": "A scent that tells a story",
+    "scroll": "Scroll"
+  },
+  "manifesto": {
+    "line": "We distill time, not perfume."
+  },
+  "collections": {
+    "eyebrow": "Collections",
+    "heading": "Three scents, three stories",
+    "items": {
+      "oud": {
+        "name": "Oud",
+        "note": "Dark smoke, a warmth that lingers.",
+        "cta": "Discover Oud"
+      },
+      "amber": {
+        "name": "Amber",
+        "note": "A resinous sweetness that settles on the skin.",
+        "cta": "Discover Amber"
+      },
+      "taif": {
+        "name": "Taif Rose",
+        "note": "A thousand roses held in a single drop.",
+        "cta": "Discover Taif Rose"
+      }
+    }
+  },
+  "craft": {
+    "eyebrow": "The Craft",
+    "heading": "Time is the ingredient",
+    "steps": {
+      "sourcing": {
+        "name": "Sourcing",
+        "duration": "40 years",
+        "note": "We choose oud splinters from trees past their fortieth year."
+      },
+      "aging": {
+        "name": "Aging",
+        "duration": "12 years",
+        "note": "The scent rests in the dark until its notes ripen."
+      },
+      "distilling": {
+        "name": "Distilling",
+        "duration": "72 hours",
+        "note": "A slow distillation over gentle heat, drop by drop."
+      }
+    }
+  },
+  "featured": {
+    "eyebrow": "The Piece",
+    "name": "Aged Oud",
+    "note": "A limited blend. One hundred bottles only.",
+    "price": "350",
+    "addToBag": "Add to bag",
+    "rotateHint": "Move to turn"
+  },
+  "marquee": {
+    "words": [
+      "Oud",
+      "Amber",
+      "Taif Rose",
+      "Musk",
+      "Agarwood",
+      "Incense",
+      "Saffron",
+      "Sandalwood"
+    ]
+  },
+  "notes": {
+    "eyebrow": "The Composition",
+    "heading": "How it unfolds",
+    "tiers": {
+      "top": {
+        "title": "Top",
+        "notes": "Bergamot · Pink pepper · Saffron"
+      },
+      "heart": {
+        "title": "Heart",
+        "notes": "Taif rose · Jasmine · Incense"
+      },
+      "base": {
+        "title": "Base",
+        "notes": "Aged oud · Amber · Sandalwood · Musk"
+      }
+    }
+  },
+  "heritage": {
+    "eyebrow": "The House in numbers",
+    "stats": {
+      "years": "years in oud",
+      "hours": "hours distilling",
+      "bottles": "bottles a batch",
+      "collections": "collections"
+    }
+  },
+  "quote": {
+    "line": "True scent is not made. It is waited for.",
+    "author": "The Dar Anbar philosophy"
+  },
+  "gallery": {
+    "eyebrow": "Glimpses",
+    "heading": "From source to bottle",
+    "captions": {
+      "sourcing": "The source",
+      "oud": "Oud",
+      "aging": "The aging",
+      "amber": "Amber",
+      "distilling": "The distillation",
+      "taif": "Taif Rose"
+    }
+  },
+  "footer": {
+    "newsletter": {
+      "heading": "Join the house",
+      "note": "Limited releases, before anyone else.",
+      "placeholder": "Your email",
+      "cta": "Subscribe"
+    },
+    "columns": {
+      "shop": {
+        "heading": "Shop",
+        "links": {
+          "oud": "Oud",
+          "amber": "Amber",
+          "taif": "Taif Rose",
+          "gifts": "Gifts"
+        }
+      },
+      "house": {
+        "heading": "The House",
+        "links": {
+          "story": "Our story",
+          "craft": "Craft",
+          "boutiques": "Boutiques",
+          "contact": "Contact"
+        }
+      }
+    },
+    "rights": "© 2026 Dar Anbar. All rights reserved."
+  }
+}
