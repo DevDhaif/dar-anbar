@@ -1,5 +1,5 @@
 export const SITE = {
-  url: (process.env.NEXT_PUBLIC_SITE_URL ?? "https://daranbar.com").replace(
+  url: (process.env.NEXT_PUBLIC_SITE_URL ?? "https://dar-anbar.vercel.app").replace(
     /\/+$/,
     "",
   ),
